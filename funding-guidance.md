@@ -98,6 +98,10 @@ This will continue to be updated, and we'd also love to add relevant job descrip
 
 Depending on the scale of your project, you may wish to consider which roles are distinct; which could be combined (e.g., you may wish to have staff who are able to act as both collections assistants and digitisers to work across all stages of preparation and digitisation); and which could be shared if you are partnering with other institutions (e.g., not every institution may need separate quality assurance). Remember there will also be support from the centre for some aspects of management, reporting and data publishing.
 
+## Minimum Digitisation Requirements
+
+The minimum digitisation requirements for the first funding call can be found [here](/assets/DiSSCo UK minimum digitisation requirements.pdf). This is the first version, dated December 2026. 
+
 ---
 
 [**Annex A – Guidance for Assessing Digitisation Equipment**](/assets/2025-06%20Annex%20A%20Guidance%20for%20Assessing%20Digitisation%20Equipment.pdf)
