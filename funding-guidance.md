@@ -100,7 +100,7 @@ Depending on the scale of your project, you may wish to consider which roles are
 
 ## Minimum Digitisation Requirements
 
-The minimum digitisation requirements for the first funding call can be found [here](/assets/DiSSCo UK minimum digitisation requirements.pdf). This is the first version, dated December 2026. 
+The minimum digitisation requirements for the first funding call can be found [here](/assets/2026%20DiSSCo%20UK%20minimum%20digitisation%20requirements.pdf). This is the first version, dated December 2026. 
 
 ---
 
